@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IronForce Gym | Planes y Horarios</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-danger" href="index.html">
+                <i class="bi bi-lightning-charge-fill"></i> IRONFORCE GYM
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="planes.html">Planes y Horarios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="entrenamiento.html">Entrenamiento</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5 flex-grow-1">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold">Nuestros Planes</h1>
+            <p class="text-muted">Elige la membresía que mejor se adapte a tus objetivos.</p>
+        </div>
+
+        <!-- CARDS DE PLANES -->
+        <div class="row g-4 mb-5">
+            <div class="col-12 col-md-4">
+                <div class="card h-100 shadow-sm card-hover text-center">
+                    <div class="card-header bg-dark text-white fw-bold py-3">Plan Básico</div>
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="card-title fw-bold my-3">S/ 89 <small class="text-muted fs-6">/ mes</small></h2>
+                        <ul class="list-unstyled mb-4 text-start mx-auto">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Acceso a sala de pesas</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Zona de cardio</li>
+                            <li class="mb-2"><i class="bi bi-x-circle-fill text-secondary me-2"></i>Clases grupales</li>
+                        </ul>
+                        <button class="btn btn-outline-danger mt-auto btn-elegir-plan" data-plan="Plan Básico" data-precio="S/ 89">Elegir Plan</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100 shadow border-danger card-hover text-center">
+                    <div class="card-header bg-danger text-white fw-bold py-3">Plan Full (Recomendado)</div>
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="card-title fw-bold my-3">S/ 129 <small class="text-muted fs-6">/ mes</small></h2>
+                        <ul class="list-unstyled mb-4 text-start mx-auto">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Acceso total a máquinas y cardio</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Clases grupales ilimitadas</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Evaluación física mensual</li>
+                        </ul>
+                        <button class="btn btn-danger mt-auto btn-elegir-plan" data-plan="Plan Full" data-precio="S/ 129">Elegir Plan</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100 shadow-sm card-hover text-center">
+                    <div class="card-header bg-dark text-white fw-bold py-3">Plan Trimestral</div>
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="card-title fw-bold my-3">S/ 105 <small class="text-muted fs-6">/ mes</small></h2>
+                        <ul class="list-unstyled mb-4 text-start mx-auto">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Todo lo del Plan Full</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>2 pases para invitados</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Congelamiento por 15 días</li>
+                        </ul>
+                        <button class="btn btn-outline-danger mt-auto btn-elegir-plan" data-plan="Plan Trimestral" data-precio="S/ 105">Elegir Plan</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- COMPONENTE: TABLA RESPONSIVE -->
+        <h2 class="fw-bold mb-3">Horarios de Clases Grupales</h2>
+        <div class="table-responsive shadow-sm rounded mb-5">
+            <table class="table table-striped table-hover align-middle mb-0">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Hora</th>
+                        <th>Lunes</th>
+                        <th>Miércoles</th>
+                        <th>Viernes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="fw-bold">07:00 AM</td>
+                        <td>Funcional</td>
+                        <td>Spinning</td>
+                        <td>Funcional</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">06:30 PM</td>
+                        <td>Full Body</td>
+                        <td>HIIT</td>
+                        <td>Abs & Core</td>
+                    </tr>
+                    <tr>
+                        <td class="fw-bold">08:00 PM</td>
+                        <td>Calistenia</td>
+                        <td>Boxeo Fit</td>
+                        <td>Calistenia</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- COMPONENTE: ACORDEON -->
+        <h2 class="fw-bold mb-3">Preguntas Frecuentes</h2>
+        <div class="accordion shadow-sm" id="faqAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                        ¿Necesito experiencia previa para inscribirme?
+                    </button>
+                </h2>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">No, nuestros entrenadores te arman una rutina inicial de adaptación desde el primer día.</div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                        ¿Cobran matrícula?
+                    </button>
+                </h2>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">Durante diciembre la matrícula es totalmente gratuita en cualquiera de los planes.</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-1 fw-bold">IronForce Gym &copy; 2026</p>
+            <small class="text-secondary">Proyecto Final - Diseño y Desarrollo Web</small>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
