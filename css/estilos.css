@@ -1,0 +1,32 @@
+/* Estilos complementarios a Bootstrap 5.3 */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.hero-img {
+    height: 450px;
+    object-fit: cover;
+    filter: brightness(0.65);
+}
+
+.card-hover {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Ajuste para el contenedor de bxSlider */
+.bx-wrapper {
+    margin: 0 auto 30px auto;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Tamaño base para demostración de FontFlex */
+.texto-flexible {
+    line-height: 1.7;
+}
